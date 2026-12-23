@@ -1,0 +1,61 @@
+<header>
+  <div class="brand"><svg class="ico-house" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#111318"/><polygon points="110,250 250,250 250,110 110,170" fill="#D7F74A"/><polygon points="262,250 402,250 402,170 262,110" fill="#FF2DCB"/><rect x="110" y="262" width="140" height="140" fill="#00E5FF"/><rect x="262" y="262" width="140" height="140" fill="#FFE100"/></svg><span>GUAITA<small>BIMup·ESPAI</small></span></div>
+  <button class="ver" id="verTag" title="Quant a guaitaBIMup Espai"></button>
+  <nav id="menubar" aria-label="Menús"></nav>
+  <div class="sp"></div>
+  <div id="flowSel" role="tablist" aria-label="Flux del projecte"></div>
+  <div class="sp"></div>
+  <div id="fileInfo"><span class="dot"></span><span id="fileName">sense-títol.json</span><span id="fileState"></span></div>
+  <button class="hbi" id="themeBtn"></button>
+  <button class="hbi wide" id="optBtn" title="Opcions del programa"></button>
+  <button class="btn" id="btnExport">Exporta</button>
+  <button class="btn acc" id="btnSave">Desa</button>
+</header>
+<div id="flowBar"><strong id="flowTitle"></strong><span id="flowHint"></span><span class="sp"></span><button class="hbi wide" id="treeBtn" aria-pressed="false"></button></div>
+<div id="toolbar"></div>
+<div id="main">
+  <aside id="rail" aria-label="Eines"></aside>
+  <aside id="rail2" aria-label="Eines (segona columna)"></aside>
+  <div id="viewWrap">
+    <div id="view"></div>
+    <div id="labels"></div>
+    <div id="selBox"></div>
+    <div id="tabs"></div>
+    <div id="ctxBar"><span id="ctxName"></span><button class="btn sm" id="ctxExit">Surt del grup (Esc)</button></div>
+    <div id="selBar"></div>
+    <div id="cubeBox">
+      <div id="cubeWrap"><canvas id="vcube" width="240" height="240"></canvas>
+        <button class="vca" id="vcU" style="left:49px;top:-2px" title="Gira 90° amunt" aria-label="Gira 90° amunt"><svg viewBox="0 0 24 24" style="width:12px;height:12px;fill:var(--accent)"><path d="M12 5l-7 8h14z"/></svg></button><button class="vca" id="vcD" style="left:49px;bottom:-2px" title="Gira 90° avall" aria-label="Gira 90° avall"><svg viewBox="0 0 24 24" style="width:12px;height:12px;fill:var(--accent)"><path d="M12 19l7-8H5z"/></svg></button><button class="vca" id="vcL" style="top:49px;left:-2px" title="Gira 90° a l’esquerra" aria-label="Gira 90° a l’esquerra"><svg viewBox="0 0 24 24" style="width:12px;height:12px;fill:var(--accent)"><path d="M5 12l8-7v14z"/></svg></button><button class="vca" id="vcR" style="top:49px;right:-2px" title="Gira 90° a la dreta" aria-label="Gira 90° a la dreta"><svg viewBox="0 0 24 24" style="width:12px;height:12px;fill:var(--accent)"><path d="M19 12l-8 7V5z"/></svg></button>
+</div>
+      <button id="navBtn" title="Navegació, projecció i vistes"><svg class="ico-house" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#111318"/><polygon points="110,250 250,250 250,110 110,170" fill="#D7F74A"/><polygon points="262,250 402,250 402,170 262,110" fill="#FF2DCB"/><rect x="110" y="262" width="140" height="140" fill="#00E5FF"/><rect x="262" y="262" width="140" height="140" fill="#FFE100"/></svg><span id="navBtnTxt">Cònica</span><span class="dim">▾</span></button>
+      <div id="navPanel"></div>
+    </div>
+    <div id="tip"><span class="d"></span><span class="t"></span><b></b></div>
+    <div id="legend">
+      <span><i style="background:#3AA23A"></i>Final</span><span><i style="background:#00B8D4"></i>Punt mig</span>
+      <span><i style="background:#DB3B3B;border-radius:0"></i>Sobre l'aresta</span><span><i style="background:#3B6FDB;border-radius:0;transform:rotate(45deg)"></i>Sobre la cara</span>
+      <span><i style="background:#A3157F"></i>Eix de pilars</span>
+    </div>
+    <nav id="bmThread" aria-label="Fil del B-model"></nav>
+    <nav id="flowDrawer" aria-label="Calaixos d'ordres"></nav>
+    <nav id="flowStrip" aria-label="Eines del pas"></nav>
+    <section id="bmTree" aria-label="Arquitectura del projecte"></section>
+    <div id="radial" role="menu" aria-label="Menú radial" style="display:none"></div>
+    <div id="toast"></div>
+    <div id="floatLayer"></div>
+  </div>
+  <aside id="railR" aria-label="Eines (dreta)"></aside>
+  <aside id="railR2" aria-label="Eines (dreta, segona columna)"></aside>
+  <aside id="tray" aria-label="Safata"></aside>
+  <aside id="tray2" aria-label="Segona safata"></aside>
+  <aside id="tray3" aria-label="Tercera safata"></aside>
+</div>
+<footer>
+  <span id="stTool"></span><select id="lvlSel" title="Nivell de treball"></select><select id="clsSel" title="Classe IFC activa: els grups nous la hi reben"></select><label class="ag" title="Auto-agrupa: empènyer una cara crea un grup amb la classe activa"><input type="checkbox" id="autoG"> auto</label><button id="stPend" class="pend" title="Grups sense classificar: clic per seleccionar-los"></button><span id="stHint"></span>
+  <span class="mono dim" id="stInfo"></span>
+  <label for="vcb" class="lbl" id="vcbLabel">Mesures</label>
+  <input id="vcb" type="text" autocomplete="off" spellcheck="false">
+  <button class="sbs" id="sbsSig" title="Quant a guaitaBIMup Espai">© SBS BIM Consulting · Jordi Subirós · AGPL-3.0</button>
+</footer>
+<div id="dlg"><div class="box" id="dlgBox"></div></div>
+<input type="file" id="fileInput" accept=".json,.skp,application/json" style="display:none">
